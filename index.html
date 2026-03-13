@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RACESHED FANTASY</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">2026 NASCAR Fantasy League</p>
+        <h1>RACESHED FANTASY</h1>
+        <p class="tagline">Three car picks. Official NASCAR finish points. Season-long bragging rights.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#standings">View Standings</a>
+          <a class="button" href="#schedule">Race Schedule</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="stat">
+          <span class="label">Players</span>
+          <strong id="playerCount">10</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Completed Races</span>
+          <strong id="completedRaceCount">0</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Next Race</span>
+          <strong id="selectedRace">—</strong>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel" id="standings">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Season leaderboard</p>
+            <h2>Championship Standings</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Player</th>
+                <th>Season Pts</th>
+                <th>Wins</th>
+                <th>Races Entered</th>
+                <th>Avg</th>
+                <th>Best Week</th>
+              </tr>
+            </thead>
+            <tbody id="standingsBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="grid two-up">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Latest scored race</p>
+              <h2 id="recentRaceTitle">Recent Results</h2>
+            </div>
+          </div>
+          <div class="table-wrap compact">
+            <table>
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Player</th>
+                  <th>Picks</th>
+                  <th>Race Pts</th>
+                </tr>
+              </thead>
+              <tbody id="recentBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">League format</p>
+              <h2>How It Works</h2>
+            </div>
+          </div>
+          <ul class="rules" id="rulesList"></ul>
+        </section>
+      </div>
+
+      <div class="grid two-up">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Roster</p>
+              <h2>Players</h2>
+            </div>
+          </div>
+          <div class="chips" id="playersChips"></div>
+        </section>
+
+        <section class="panel" id="schedule">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">2026 Cup schedule</p>
+              <h2>Race Calendar</h2>
+            </div>
+          </div>
+          <div class="schedule-list" id="scheduleList"></div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Commissioner note</p>
+            <h2>Official Scoring</h2>
+          </div>
+        </div>
+        <p style="margin:0;color:var(--muted);line-height:1.65;max-width:75ch;">
+          Official race scoring and commissioner workbook access stay private. This site is the public Race Shed Fantasy board for players.
+        </p>
+      </section>
+    </main>
+  </div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
